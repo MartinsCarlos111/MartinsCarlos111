@@ -48,6 +48,6 @@ Tecnólogo em Análise e Desenvolvimento de Sistemas, FIAP (2026) · Pós-gradua
 
 ## Contribuições
 
-> O gráfico inclui as contribuições em repositórios privados do setor financeiro, sem mostrar nomes nem código.
+> O ranking de linguagens mostra só os repositórios públicos. A maior parte do meu trabalho está em repositórios privados do setor financeiro, que entram apenas na contagem total de contribuições, sem mostrar nomes nem código.
 
 ![Contribuições em 3D](./profile-3d-contrib/profile-night-rainbow.svg)
