@@ -48,6 +48,6 @@ Tecnólogo em Análise e Desenvolvimento de Sistemas, FIAP (2026) · Pós-gradua
 
 ## Contribuições
 
-> O gráfico abaixo conta só as contribuições em repositórios públicos. Tenho mais de 4.000 contribuições no total, mas a maior parte está em repositórios privados do setor financeiro, que não entram nesta conta.
+> O gráfico inclui as contribuições em repositórios privados do setor financeiro, sem mostrar nomes nem código.
 
 ![Contribuições em 3D](./profile-3d-contrib/profile-night-rainbow.svg)
