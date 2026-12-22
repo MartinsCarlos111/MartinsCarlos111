@@ -1,26 +1,37 @@
-# 👋 Olá, eu sou o Carlos Martins
+# Carlos Eduardo Gomes Martins
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/__martinscarlos/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](SEU_LINKEDIN_AQUI)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MartinsCarlos111)
+**Software Engineer · Sistemas de pagamento (Pix, SPI, SPB) · Regulatório Bacen · IA aplicada ao mercado financeiro**
 
----
+Desenvolvo sistemas críticos para bancos, fintechs e instituições de pagamento: core bancário, Pix e Pix Automático, cabines SPI e SPB, antifraude e conformidade com o Banco Central. Também construo soluções de IA para o setor financeiro, como RAG sobre as normas do Bacen e agentes que verificam de forma contínua se a operação segue as normas.
 
-## 💻 Tecnologias & Ferramentas
+🌐 [martinscarlos111.github.io](https://martinscarlos111.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/carlos-eduardo-gomes-martins-b7044b213/) · ✉️ carloseduardogomesmartins@outlook.com
 
-**Backend & APIs**  
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+![Contribuições em 3D](./profile-3d-contrib/profile-night-rainbow.svg)
 
+## O que eu faço
 
-**Frontend & UI**  
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+- **Pagamentos:** Pix, Pix Automático (mensagens pain), SPI e DICT, SPB (STR, PAG, SEL e SLB) e mensageria da RSFN.
+- **Regulatório:** CCS, e-Financeira, PLD, guarda de logs de auditoria e adequação a novas resoluções do Banco Central.
+- **IA:** RAG, agentes e multiagentes (LangGraph, CrewAI), servidores MCP e análise de crédito com LLMs.
+- **Infraestrutura:** AWS, Oracle Cloud e Google Cloud, Terraform, Kubernetes, CI/CD e observabilidade com Prometheus e Grafana.
 
-**Cloud & DevOps**  
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/> <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+## Projetos em destaque
 
-**Banco de Dados**  
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+| Projeto | O que é |
+|---|---|
+| [Site e fluxo do Pix em 3D](https://github.com/MartinsCarlos111/MartinsCarlos111.github.io) | Portfólio com animação 3D do envio de um Pix: app, antifraude, core bancário, PSTI e Banco Central, com as mensagens pacs.008 e pacs.002. |
+| [API Oficina Mecânica](https://github.com/Arquitetura-Software-FIAP-17SOAT/api-oficina-mecanica) | Projeto da pós em Arquitetura de Software (FIAP): FastAPI com DDD e Clean Architecture, publicada no AWS EKS. |
 
-**Observabilidade & Monitoramento**  
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/> <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opente"/> 
+A maior parte do meu trabalho está em repositórios privados do setor financeiro. Os detalhes estão no [site](https://martinscarlos111.github.io/).
+
+## Stack
+
+- **Linguagens:** Python, Java, TypeScript/Node.js, C#/.NET e PHP
+- **Frameworks:** FastAPI, Spring Boot, Fastify, Next.js, React, Laravel e Vue.js
+- **Dados e mensageria:** PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, SQS, Neo4j, ChromaDB e Qdrant
+- **IA:** LangGraph, LangChain, CrewAI, OpenAI, Gemini e MCP
+- **Cloud e DevOps:** AWS, Oracle Cloud, Google Cloud, Terraform, Docker, Kubernetes, GitHub Actions, Jenkins, Prometheus e Grafana
+
+## Formação
+
+Tecnólogo em Análise e Desenvolvimento de Sistemas, FIAP (2026) · Pós-graduação em Arquitetura de Software, FIAP (em andamento)
